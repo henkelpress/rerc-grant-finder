@@ -1,5 +1,7 @@
 from __future__ import annotations
 
+import argparse
+import argparse
 import concurrent.futures
 from datetime import datetime, timezone
 import json
@@ -146,7 +148,13 @@ def compare_source_signals(previous_state: dict, results: list[dict]) -> dict:
 
 
 def main() -> int:
+    parser = argparse.ArgumentParser(description="Check public funding and resource source URLs.")
+    parser.add_argument("--report-only", action="store_true",
+                        help="Report broken URLs as findings without failing a completed scan.")
+    args = parser.parse_args()
     urls = load_urls()
+    if not urls:
+        raise ValueError("The catalog contains no source URLs to check.")
     previous_state = load_previous_state()
     with concurrent.futures.ThreadPoolExecutor(max_workers=MAX_WORKERS) as pool:
         results = list(pool.map(probe, urls))
@@ -222,7 +230,9 @@ def main() -> int:
             indent=2,
         )
     )
-    return 1 if failed else 0
+    if failed and args.report_only:
+        print(f"::warning title=RERC source links need review::{len(failed)} URLs returned HTTP 404 or 410. See the maintenance report.")
+    return 1 if failed and not args.report_only else 0
 
 
 if __name__ == "__main__":

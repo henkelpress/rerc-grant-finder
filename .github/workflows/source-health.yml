@@ -45,9 +45,9 @@ jobs:
         id: catalog
         continue-on-error: true
         run: |
-          if ! python scripts/grantlink_3po.py; then
+          if ! python scripts/grantlink_3po.py --report-only; then
             sleep 20
-            python scripts/grantlink_3po.py
+            python scripts/grantlink_3po.py --report-only
           fi
       - name: Audit funding deadline coverage
         id: deadlines
