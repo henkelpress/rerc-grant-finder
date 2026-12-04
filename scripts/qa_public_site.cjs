@@ -129,6 +129,11 @@ async function main() {
     ]);
     check("catalog_counts", JSON.stringify(checks.counts) === JSON.stringify(checks.expectedCounts));
 
+    const setClosedRounds = (checked) => page.locator("#includeClosed").evaluate((input, enabled) => {
+      if (input.checked !== enabled) input.click();
+    }, checked);
+    check("closed_rounds_hidden_by_default", !(await resultIds(page)).includes("RERC-FND-0271"));
+    await setClosedRounds(true);
     const windowIds = await resultIds(page);
     checks.virginiaRegional = {
       opportunityAppalachia: windowIds.includes("RERC-FND-0271"),
@@ -142,6 +147,7 @@ async function main() {
       opportunityAppalachiaExcluded: !oregonIds.includes("RERC-FND-0271"),
       psegExcluded: !oregonIds.includes("RERC-FND-0269")
     };
+    await setClosedRounds(false);
     await selectStateFromAnyPhase(page, "New Jersey");
     checks.newJerseyRegional = await page.evaluate(() => {
       const byId = new Map(window.RERCExplorer.catalog.map((item) => [item.item_id, item]));
@@ -181,6 +187,7 @@ async function main() {
     await selectStateFromAnyPhase(page, "Virginia");
     await page.evaluate(() => window.RERCExplorer.chooseMode("Funding"));
     await page.waitForTimeout(100);
+    await setClosedRounds(true);
     const appalachiaCard = page.locator('article[data-item-id="RERC-FND-0271"]');
     checks.vdotTa = await page.evaluate(() => window.RERCExplorer.catalog.find((item) => item.item_id === "RERC-FND-0585")?.source_url || "");
     check("vdot_transportation_alternatives_url", checks.vdotTa === "https://www.vdot.virginia.gov/doing-business/for-localities/local-assistance/transportation-alternatives/");
@@ -199,6 +206,8 @@ async function main() {
     });
     check("public_card_contract", /^Who:/.test(checks.card.who) && checks.card.whoBeforeDetails
       && /^https:\/\//.test(checks.card.link) && checks.card.coverage && checks.card.noWhy && checks.card.score.length > 0);
+
+    await setClosedRounds(false);
 
     checks.fundingTiming = await page.evaluate(() => window.RERCExplorer.fundingTimingCounts(window.RERCExplorer.catalog.filter((item) => item.item_type === "Funding")));
     const browserDeadlineRecords = await page.evaluate(() => Object.fromEntries(
