@@ -5,7 +5,7 @@
   "funding": 851,
   "resources": 196,
   "community_examples": 10,
-  "catalog_source_commit": "60c0f238cffb56ab8e37a049229685db6b70a813",
+  "catalog_source_commit": "c4857d9088609a3d98ee87440d5bebbca3fa1b3d",
   "release_binding_note": "This is the source commit used to generate the files. The QA report records the generated file hashes.",
   "site_sha256": {
     "index.html": "b4ee3a747c600d3573666ed2ca2122a0356fd0ce00a57be6578f5ad6b1edcef2",
@@ -16,9 +16,9 @@
     "ui-i18n.js": "78c7898a827e42f75bc4a60377cd96b5d2a5550176867162340aef5c70960bb8",
     "deadline-utils.js": "9630163876672f5d0dd801ba18ab96b1c91b076a657e6b42f0130f7db959d402",
     "site-config.js": "7802db1651f5ea8e7d3f6b7bf5b5f055c4ca509e0990cda47aba7226d17881c5",
-    "data.js": "f0cf97d7460cee08b606a0a4a20b6a18f84a097e2a5de6cd4a72836b66b443ca",
+    "data.js": "617f8397d611929c5393bb4d0d52652a554f1fa18886c17b9b25a96820f0e0d7",
     "case_studies.js": "13b81cdff1d86ed4529e29764e98bd66d92a999b116f911147e77665cab16dd2",
-    "maintenance/multistate_coverage.json": "d75f8faf28bfdc35b426b1d67f433a1f60abbbbe8ce7373c1c05f9520c36e87d",
+    "maintenance/multistate_coverage.json": "18c182527f84430f48f2b18853ce2ba708565595c31df4356c76b26207dc6aeb",
     "favicon.svg": "08bd8268fdeb2a2e83d8a55d89c92afcedc01024c585fc6401c8897f6878cd04",
     "vendor/jszip.min.js": "acc7e41455a80765b5fd9c7ee1b8078a6d160bbbca455aeae854de65c947d59e",
     "vendor/lucide.min.js": "3411692820cb8d47543f69496aa25fd603a358f4498046f41c508a5a3342210e",
@@ -27,22 +27,22 @@
     "README.md": "4df77ed73ed5ce78bc6f272936976e6001a2e09c4cceb63042b835855ec09f9c"
   },
   "source_sha256": {
-    "data.js": "f0cf97d7460cee08b606a0a4a20b6a18f84a097e2a5de6cd4a72836b66b443ca",
+    "data.js": "617f8397d611929c5393bb4d0d52652a554f1fa18886c17b9b25a96820f0e0d7",
     "case_studies.js": "13b81cdff1d86ed4529e29764e98bd66d92a999b116f911147e77665cab16dd2"
   },
   "docx": {
     "file": "RERC_Community_Explorer_Appendix_2026-12-04.docx",
-    "bytes": 302290,
-    "sha256": "1867accf96444071af6e87f7a6d31f0e065b9de7fa594b3a4c92184c9011930a"
+    "bytes": 302283,
+    "sha256": "b953af050ee622a7c01eebec487e2d8e05314cb8a46ee1584c2e9d2ee8a953fc"
   },
   "xlsx": {
     "file": "RERC_Community_Explorer_Master_2026-12-04.xlsx",
-    "bytes": 285852,
-    "sha256": "7094d4c1b9784ff7c04ea7bfb7da52503fd0bd4313e002d485f14f9c3c5e4012"
+    "bytes": 285848,
+    "sha256": "0b05d68642fac9fc95fa0df20a7dd3b704a5238cc9d0d22d7b90194e4e4185f6"
   },
   "csv": {
     "file": "RERC_Community_Explorer_Master_2026-12-04.csv",
-    "bytes": 632345,
-    "sha256": "4d47ccf9a723fc2092ecc5e5309e96b661c7c30353a6e99d8aa82d8e01b74ffd"
+    "bytes": 632305,
+    "sha256": "fcd1e0b351ab3ceff70c0e8e37b9730bb08bccc7ef797e235be1796248b471c6"
   }
 }
