@@ -354,6 +354,138 @@
       ],
       "coverage_note": "The Territorial Highway Program serves the four listed territories.",
       "coverage_source_url": "https://www.fhwa.dot.gov/pgc/index.cfm?ddisc=84&dsub=969"
+    },
+    {
+      "item_id": "RERC-FND-AITA-2026-003",
+      "covered_states": [
+        "Arizona",
+        "California",
+        "Colorado",
+        "Kansas",
+        "Montana",
+        "Nebraska",
+        "Nevada",
+        "New Mexico",
+        "Oklahoma",
+        "Texas",
+        "Utah",
+        "Wyoming"
+      ],
+      "coverage_note": "Available through participating Western National Parks partner parks; check the program page for the current park list.",
+      "coverage_source_url": "https://wnpa.org/grants"
+    },
+    {
+      "item_id": "RERC-FND-AITA-2026-004",
+      "covered_states": [
+        "Arizona",
+        "California",
+        "Colorado",
+        "Kansas",
+        "Montana",
+        "Nebraska",
+        "Nevada",
+        "New Mexico",
+        "Oklahoma",
+        "Texas",
+        "Utah",
+        "Wyoming"
+      ],
+      "coverage_note": "Projects must benefit a participating park and be approved and submitted by the park superintendent or acting superintendent.",
+      "coverage_source_url": "https://wnpa.org/what-we-do/research/research-grants"
+    },
+    {
+      "item_id": "RERC-FND-AITA-2026-010",
+      "covered_states": [
+        "Colorado",
+        "Iowa",
+        "Kansas",
+        "Minnesota",
+        "Montana",
+        "Nebraska",
+        "New Mexico",
+        "North Dakota",
+        "Oklahoma",
+        "South Dakota",
+        "Texas",
+        "Wyoming"
+      ],
+      "coverage_note": "Projects must fall within the program's mapped Great Plains grassland boundary; county and project location eligibility must be confirmed with NFWF.",
+      "coverage_source_url": "https://www.nfwf.org/programs/great-plains-grassland-fund"
+    },
+    {
+      "item_id": "RERC-FND-AITA-2026-014",
+      "covered_states": [
+        "Arizona",
+        "California",
+        "Colorado",
+        "Hawaii",
+        "Idaho",
+        "Kansas",
+        "Montana",
+        "Nebraska",
+        "Nevada",
+        "New Mexico",
+        "North Dakota",
+        "Oklahoma",
+        "Oregon",
+        "South Dakota",
+        "Texas",
+        "Utah",
+        "Washington",
+        "Wyoming"
+      ],
+      "coverage_note": "Available in Reclamation's western-state and Hawaii service area; check program rules for eligible watershed groups.",
+      "coverage_source_url": "https://www.usbr.gov/watersmart/cwmp/index.html"
+    },
+    {
+      "item_id": "RERC-FND-AITA-2026-015",
+      "covered_states": [
+        "Arizona",
+        "California",
+        "Colorado",
+        "Hawaii",
+        "Idaho",
+        "Kansas",
+        "Montana",
+        "Nebraska",
+        "Nevada",
+        "New Mexico",
+        "North Dakota",
+        "Oklahoma",
+        "Oregon",
+        "South Dakota",
+        "Texas",
+        "Utah",
+        "Washington",
+        "Wyoming"
+      ],
+      "coverage_note": "Available in Reclamation's western-state and Hawaii service area; applicants must meet Title XVI or WIIN eligibility requirements.",
+      "coverage_source_url": "https://www.usbr.gov/watersmart/title/"
+    },
+    {
+      "item_id": "RERC-FND-AITA-2026-016",
+      "covered_states": [
+        "Arizona",
+        "California",
+        "Colorado",
+        "Hawaii",
+        "Idaho",
+        "Kansas",
+        "Montana",
+        "Nebraska",
+        "Nevada",
+        "New Mexico",
+        "North Dakota",
+        "Oklahoma",
+        "Oregon",
+        "South Dakota",
+        "Texas",
+        "Utah",
+        "Washington",
+        "Wyoming"
+      ],
+      "coverage_note": "Available in Reclamation's western-state and Hawaii service area; confirm project and applicant eligibility with Reclamation.",
+      "coverage_source_url": "https://www.usbr.gov/watersmart/ewrp/index.html"
     }
   ]
 }
