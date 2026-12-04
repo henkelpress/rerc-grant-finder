@@ -57,9 +57,9 @@
     },
     "live_catalog": {
       "status": "PASS",
-      "total_items": 1031,
-      "funding_items": 829,
-      "resource_items": 192,
+      "total_items": 1057,
+      "funding_items": 851,
+      "resource_items": 196,
       "case_study_items": 10,
       "territory_filter_checked": true,
       "case_study_unique_urls_checked": 9,
@@ -148,7 +148,7 @@
     "status": "PENDING_BUILD"
   },
   "verification_inputs": {
-    "browser_contract_sha256": "e951f242b76879145f3a7b659dd70cc0bc446aa1dd26d904289c485b05dc0ca3",
+    "browser_contract_sha256": "df9a5c15badeab3d997fdc80d857de078df732e31b972b787df1c6e9ee64c80f",
     "local_gemma_report_sha256": "5383f6d92de2c91a430bda95d82703c83a5d7280894f2ad38dbb3866c4f98bd4"
   }
 }
